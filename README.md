@@ -226,3 +226,7 @@ Bu proje, açık kaynaklı bir kültür ve tarih bilinci inisiyatifidir. İlahiy
 
 Bu arşivin yapısal mimarisi [MIT Lisansı](LICENSE) ile açık kaynak olarak sunulmuştur. Ancak, içerikte paylaşılan kitap alıntıları, akademik makaleler ve çevirilerin telif hakları yazarlarına ve yayıncılarına aittir. Buradaki tüm paylaşımlar "Eğitim ve Araştırma Amaçlı Adil Kullanım" (Fair Use) prensiplerine tabidir. Arşiv içeriği herhangi bir ticari amaç veya izinsiz basım için kullanılamaz.
 ```
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
