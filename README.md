@@ -227,10 +227,12 @@ Bu proje, açık kaynaklı bir kültür ve tarih bilinci inisiyatifidir. İlahiy
 Bu arşivin yapısal mimarisi [MIT Lisansı](LICENSE) ile açık kaynak olarak sunulmuştur. Ancak, içerikte paylaşılan kitap alıntıları, akademik makaleler ve çevirilerin telif hakları yazarlarına ve yayıncılarına aittir. Buradaki tüm paylaşımlar "Eğitim ve Araştırma Amaçlı Adil Kullanım" (Fair Use) prensiplerine tabidir. Arşiv içeriği herhangi bir ticari amaç veya izinsiz basım için kullanılamaz.
 ```
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
